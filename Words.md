@@ -1,15 +1,15 @@
 # All words
 [[BEGIN|Word: begin]]
 
-CLEAR
+[[CLEAR|Word: clear]]
 
 [[DO|Word: do loop]]
 
-DOCOL
+[[DOCOL|Word: docol]]
 
-EXECUTE
+[[EXECUTE|Word: execute]]
 
-I
+[[I|Word:: do loop]]
 
 [[LOOP|Word: do loop]]
 
