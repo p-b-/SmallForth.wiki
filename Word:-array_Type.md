@@ -1,0 +1,1 @@
+Pushes the array_type type onto the stack.
