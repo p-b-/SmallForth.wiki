@@ -1,5 +1,5 @@
 # All words
-BEGIN
+[[BEGIN|word begin]]
 
 CLEAR
 
