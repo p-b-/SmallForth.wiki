@@ -11,13 +11,11 @@
 
 [[I|Word: do loop]]
 
-[[LOOP|Word: do loop]]
-
-NEXT
+[[LOOP|Word: i]]
 
 RCLEAR
 
-SEE
+[[SEE|Word: see]]
 
 UNLOOP
 
