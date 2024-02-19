@@ -13,13 +13,13 @@
 
 [[LOOP|Word: i]]
 
-RCLEAR
+[[RCLEAR|Word: clear stack]]
 
 [[SEE|Word: see]]
 
 UNLOOP
 
-WHILE
+[[WHILE|Word: begin]]
 
 .
 
