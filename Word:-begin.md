@@ -2,8 +2,8 @@
 
 Begin is an immediate word, and must be part of a colon definition.  It marks the start of a loop:
 
-* BEGIN xxx ( f -- ) UNTIL
+* BEGIN xxx ( b -- ) UNTIL
 * BEGIN xxx AGAIN
-* BEGIN xxx ( f -- ) WHILE yyy REPEAT
+* BEGIN xxx ( b -- ) WHILE yyy REPEAT
 
-Where xxx and yyy represent other words, and ( f -- ) represent a flag on the stack to be consumed.
+Where xxx and yyy represent other words, and ( b -- ) represent a boolean flag on the stack to be consumed.
