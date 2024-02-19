@@ -3,6 +3,8 @@
 
 [[CLEAR|Word: clear, rclear]]
 
+[[CONSTANT|Word: constant]]
+
 [[DO|Word: do loop]]
 
 [[DOCOL|Word: docol]]
@@ -19,8 +21,11 @@
 
 UNLOOP
 
+[[VARIABLE|Word: variable]]
+
 [[WHILE|Word: begin]]
 
 .
 
-.s
+[[.s|Word: .s]]
+[[@|Word: @]]
