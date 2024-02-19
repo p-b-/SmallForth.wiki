@@ -2,7 +2,7 @@
 
 ## See also
 
-* [[cr|Word: cr]]
-* [[EMIT|Word: emit]]
+* [[CR|Word: cr]]
+* [[SPACE|Word: space]]
 * [[SPACES|Word: spaces]]
 * [[.|Word: .]]
