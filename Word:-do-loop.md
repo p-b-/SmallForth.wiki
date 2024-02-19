@@ -9,13 +9,13 @@ Where xxx represents other words, and n and m represent the max the loop counter
 
 p (for +LOOP) is an increment to the iteration variable, which is 1 for LOOP.
 
-Example
+## Example
 
 `: countToTen 10 0 do i . cr loop ;`
 
 This will count up to 10, but not including 10.  Note the `i` word outputs the current iteration value.
 
-See also:
+## See also:
 
 [[Begin loop|Word: begin]]
 [[unloop|Word: unloop]]
