@@ -9,7 +9,7 @@
 
 [[EXECUTE|Word: execute]]
 
-[[I|Word:: do loop]]
+[[I|Word: do loop]]
 
 [[LOOP|Word: do loop]]
 
