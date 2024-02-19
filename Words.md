@@ -3,7 +3,7 @@
 
 CLEAR
 
-DO
+[[DO|Word: do loop]]
 
 DOCOL
 
@@ -11,7 +11,7 @@ EXECUTE
 
 I
 
-LOOP
+[[LOOP|Word: do loop]]
 
 NEXT
 
