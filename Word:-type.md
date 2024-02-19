@@ -2,4 +2,4 @@
 Pushes the type of the element onto the top of the stack.
 
 ## See also
-* [[array_
+* [[array_type|Word: array_Type]]
