@@ -70,4 +70,6 @@ UNLOOP
 
 [[@|Word: @]] ( pter -- *pter )
 
+[[!|Word: !]] ( value pter -- )
+
 [[\`|Word: \`]] ( -- address of word )
