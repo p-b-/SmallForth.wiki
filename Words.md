@@ -1,7 +1,7 @@
 # All words
 [[BEGIN|Word: begin]]
 
-[[CLEAR|Word: clear]]
+[[CLEAR|Word: clear stack]]
 
 [[DO|Word: do loop]]
 
