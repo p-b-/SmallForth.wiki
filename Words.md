@@ -1,28 +1,28 @@
 # All words
 
-[[ALLOT|Word: allot]]
+[[ALLOT|Word: allot]] ( n -- )
 
-[[AND|Word: and]]
+[[AND|Word: and]] ( b1 b2 -- b1 && b2 )
 
 [[ARRAY_TYPE|Word: array_Type]]
 
-[[BEGIN|Word: begin]]
+[[BEGIN|Word: begin]] ( -- )
 
-[[CLEAR|Word: clear, rclear]]
+[[CLEAR|Word: clear, rclear]] ( [...] -- )
 
 [[CONSTANT|Word: constant]]
 
 [[CONSTRUCT|Word: construct]]
 
-[[CR|Word: cr]]
+[[CR|Word: cr]] ( -- ) 
 
 [[DEFINE|Word: define]]
 
-[[DO|Word: do loop]]
+[[DO|Word: do loop]] ( n m -- )
 
 [[DOCOL|Word: docol]]
 
-[[DUP|Word: dup]]
+[[DUP|Word: dup]] ( el -- el el )
 
 [[ELAPSEDSECONDS|Word: elapsedSeconds]]
 
@@ -30,25 +30,29 @@
 
 [[EXECUTE|Word: execute]]
 
-[[I|Word: do loop]]
+[[I|Word: do loop]] ( -- iteration var )
 
-[[IF|Word: if/then/else]]
+[[IF|Word: if/then/else]] ( b -- )
 
 [[LOOP|Word: i]]
 
-[[NOT|Word: not]]
+[[NOT|Word: not]] ( b -- !b )
 
-[[OR|Word: or]]
+[[OR|Word: or]] ( b1 b2 -- b1 || b2 )
 
-[[RCLEAR|Word: clear, rclear]]
+[[RCLEAR|Word: clear, rclear]] ( r[...]  -- )
 
-[[SEE|Word: see]]
+[[SEE|Word: see]] ( $word -- )
 
-[[SWAP|Word: swap]]
+[[SPACE|Word: space]] ( -- )
 
-[[TYPE|Word: type]]
+[[SPACES|Word: spaces]] ( n -- )
 
-UNLOOP
+[[SWAP|Word: swap]] ( el1 el2 -- el2 el1 )
+
+[[TYPE|Word: type]] ( el -- typeof(el) )
+
+UNLOOP 
 
 [[VARIABLE|Word: variable]]
 
@@ -56,15 +60,14 @@ UNLOOP
 
 [[XOR|Word: xor]]
 
+[[.|Word: .]] ( element -- )
 
-[[.|Word: .]]
+[[.rs|Word: .rs]]  ( r[n...] -- r[n...] )
 
-[[.rs|Word: .rs]]
+[[.s|Word: .s]] ( [elements] -- [elements] )
 
-[[.s|Word: .s]]
+[[.ts|Word: .ts]]  ( t[elements] -- t[elements] )
 
-[[.ts|Word: .ts]]
+[[@|Word: @]] ( pter -- *pter )
 
-[[@|Word: @]]
-
-[[\`|Word: \`]]
+[[\`|Word: \`]] ( -- address of word )
