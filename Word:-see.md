@@ -4,6 +4,6 @@ If the pointer to the word on the top of the stack is a second level word, or a 
 
 ## Examples
 
-`\` if see `
+\` if see
 
 will decompile the word `if`
