@@ -6,4 +6,5 @@ It does not compile to assembly. However it does allow user-defined objects, has
 
 It isn't complete, and should be regarded as a toy implementation.
 
+[All Words](https://github.com/p-b-/SmallForth/wiki/Words)
 
