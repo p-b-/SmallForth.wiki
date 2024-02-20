@@ -1,5 +1,7 @@
 # All words
 
+Note, this isn't actually all the words yet. prebuiltwords.cpp contains the full list.
+
 [[ALLOT|Word: allot]] ( n -- )
 
 [[AND|Word: and]] ( b1 b2 -- b1 && b2 )
