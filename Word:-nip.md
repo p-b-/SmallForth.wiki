@@ -8,7 +8,7 @@ Removes the penultimate stack element
 * [[DUP2|Word: dup2]] ( el -- el el el )
 * [[OVER|Word: over]] ( el1 el2 -- el1 el2 el1 )
 * [[ROT|Word: rot]] ( el1 el2 el3 -- el2 el3 el1 )
-* [[-ROT|Word: -rot]] ( el1 el2 el3 -- el3 el1 el2 )
+* [[-ROT|Word: reverse rot]] ( el1 el2 el3 -- el3 el1 el2 )
 * [[SWAP|Word: swap]] ( el1 el2 -- el2 el1 )
 * [[TUCK|Word: tuck]] ( el1 el2 -- el2 el1 el2 )
 * [[2DROP|Word: 2drop]] ( el1 el2 -- )
