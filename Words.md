@@ -24,7 +24,7 @@
 
 [[DOCOL|Word: docol]]
 
-[[DROP||Word: drop]] ( el1 -- )
+[[DROP|Word: drop]] ( el1 -- )
 
 [[DUP|Word: dup]] ( el -- el el )
 
