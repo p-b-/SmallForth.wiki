@@ -144,7 +144,7 @@
 
 [[,|Word: ,]]
 
-\] [[start compilation|Word: start compilation]]]
+\] [[start compilation|Word: start compilation]]
 [[\[|Word: end compilation]]
 
 
