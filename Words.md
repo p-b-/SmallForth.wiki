@@ -46,6 +46,8 @@
 
 [[FALSE|Word: false]]
 
+[[FETCHLITERAL|Word: fetchLiteral]]
+
 [[HERE|Word: here]]
 
 [[(HERE)|Word: (here)]]
@@ -57,6 +59,13 @@
 [[ISOBJECT|Word: isObject]] ( el -- b )
 
 [[ISPTER|Word: isPter]] ( el|pter -- b )
+
+[[JUMP|Word: jump]]
+
+[[JUMPONFALSE|Word: jumpOnFalse]]
+
+[[JUMPONTRUE|Word: jumpOnTrue]]
+
 
 [[LITERAL|Word: literal]]
 
@@ -84,6 +93,8 @@
 
 [[RDEPTH|Word: rdepth]]
 
+[[REVEAL|Word: reveal]]
+
 [[ROT|Word: rot]] ( el1 el2 el3 -- el2 el3 el1 )
 
 [[-ROT|Word: reverse rot]] ( el1 el2 el3 -- el3 el1 el2 )
@@ -93,6 +104,8 @@
 [[SPACE|Word: space]] ( -- )
 
 [[SPACES|Word: spaces]] ( n -- )
+
+[[STACKREVEAL|Word: stackReveal]]
 
 [[SWAP|Word: swap]] ( el1 el2 -- el2 el1 )
 
@@ -115,6 +128,8 @@
 [[UNLOOP|Word: unloop]]
 
 [[UNTIL|Word: begin]]
+
+[[UPDATEFORWARDJUMP|Word: updateForwardJump]]
 
 [[VARIABLE|Word: variable]]
 
@@ -158,6 +173,8 @@
 [[@|Word: @]] ( pter -- *pter )
 
 [[!|Word: !]] ( value pter -- )
+
+[[!INWORD|Word: !inWord]]
 
 [[\`|Word: \`]] ( -- address of word )
 
