@@ -2,6 +2,8 @@
 
 Note, this isn't actually all the words yet. prebuiltwords.cpp contains the full list.
 
+[[AGAIN|Word: begin]] ( -- )
+
 [[ALLOT|Word: allot]] ( n -- )
 
 [[AND|Word: and]] ( b1 b2 -- b1 && b2 )
