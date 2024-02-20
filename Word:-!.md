@@ -18,5 +18,5 @@ Pushes a pter to 10 onto the stack
 Pokes 15 into the variable CTER
 
 ## See also
-* [[@|Words: @]]
+* [[@|Word: @]]
 * [[VARIABLE|Word: variable]]
