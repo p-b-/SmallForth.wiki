@@ -10,6 +10,20 @@ Based on the flag on the stack, execution either continues after the `if` statem
 
 Based on the flag on the stack, if true, xxx is executed. If false, yyy is executed. zzz is executed after these statements.
 
+Nested if/else:
+
+
+ `( f -- ) if aaa else`
+
+      `( f -- ) if ccc else`
+
+      `( f -- ) if eee else`
+
+ 	  `fff`
+
+      `THEN THEN THEN`
+
+
 ## Examples
 
 `: printTruth if " truth " else " falsehood " then . cr ;`
