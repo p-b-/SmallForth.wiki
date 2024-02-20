@@ -1,4 +1,4 @@
-Pushes current size of return stack onto data stack.
+Pushes current size of the return stack onto data stack.
 
 ## See also
 
