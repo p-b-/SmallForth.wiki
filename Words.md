@@ -32,6 +32,8 @@
 
 [[ELAPSEDSECONDS|Word: elapsedSeconds]]
 
+[[ELSE|Word: if then else]]
+
 [[EMIT|Word: emit]]
 
 [[EXCEPTION|Word: exception]]
@@ -73,6 +75,8 @@
 [[SPACES|Word: spaces]] ( n -- )
 
 [[SWAP|Word: swap]] ( el1 el2 -- el2 el1 )
+
+[[THEN|Word: if then else]]
 
 [[TOCHAR|Word: toChar]] ( n -- c )
 
