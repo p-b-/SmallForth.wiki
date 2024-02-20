@@ -86,6 +86,8 @@
 
 [[UNLOOP|Word: unloop]]
 
+[[UNTIL|Word: being]]
+
 [[VARIABLE|Word: variable]]
 
 [[WHILE|Word: begin]]
