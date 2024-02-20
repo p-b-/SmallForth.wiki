@@ -18,4 +18,4 @@ Duplicates the top element twice.
 * [[2ROT|Word: 2rot]] ( el1 el2 el3 el4 el5 el6 -- el3 el4 el5 el6 el1 el2 )
 * [[2SWAP|Word: 2swap]] ( el1 el2 el3 el4 -- el3 el4 el1 el2 )
 * [[2TUCK|Word: 2tuck]] ( el1 el2 el3 el4 -- el3 el4 el1 el2 el3 el4 )
-* [[-2ROT|Word: -2rot]] ( el1 el2 el3 el4 el5 el6 -- el5 el6 el1 el2 el3 el4 )
+* [[-2ROT|Word: reverse 2rot]] ( el1 el2 el3 el4 el5 el6 -- el5 el6 el1 el2 el3 el4 )
