@@ -3,7 +3,6 @@
 Drops the top element of the stack
 
 ## See also
-* [[DROP|Word: drop]] ( el -- )
 * [[DUP|Word: dup]] ( el -- el el )
 * [[DUP2|Word: dup2]] ( el -- el el el )
 * [[NIP|Word: nip]] ( el1 el2 - el2 )
