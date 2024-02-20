@@ -94,8 +94,6 @@
 
 [[+LOOP|Word: do loop]]
 
-[[-ROT|Word: -rot]] ( el1 el2 el3 -- el3 el1 el2 )
-
 [[2DROP|Word: 2drop]] ( el1 el2 -- )
 
 [[2DUP|Word: 2dup]] ( el1 el2 -- el1 el2 el1 el2 )
