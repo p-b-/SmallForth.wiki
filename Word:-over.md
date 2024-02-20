@@ -1,6 +1,6 @@
 ( el1 el2 -- el1 el2 el1 )
 
-Duplicates the penulimate stack element and pushes it to the top
+Duplicates the penultimate stack element and pushes it to the top
 
 ## See also
 * [[DROP|Word: drop]] ( el -- )
