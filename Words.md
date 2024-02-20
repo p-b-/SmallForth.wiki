@@ -79,6 +79,8 @@ Note, this isn't actually all the words yet. prebuiltwords.cpp contains the full
 
 [[NIP|Word: nip]] ( el1 el2 - el2 )
 
+[[NEXT|Word: next]]
+
 [[NOT|Word: not]] ( b -- !b )
 
 [[OR|Word: or]] ( b1 b2 -- b1 || b2 )
