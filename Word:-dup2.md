@@ -8,7 +8,7 @@ Duplicates the top element twice.
 * [[NIP|Word: nip]] ( el1 el2 - el2 )
 * [[OVER|Word: over]] ( el1 el2 -- el1 el2 el1 )
 * [[ROT|Word: rot]] ( el1 el2 el3 -- el2 el3 el1 )
-* [[-ROT|Word: -rot]] ( el1 el2 el3 -- el3 el1 el2 )
+* [[-ROT|Word: reverse rot]] ( el1 el2 el3 -- el3 el1 el2 )
 * [[SWAP|Word: swap]] ( el1 el2 -- el2 el1 )
 * [[TUCK|Word: tuck]] ( el1 el2 -- el2 el1 el2 )
 * [[2DROP|Word: 2drop]] ( el1 el2 -- )
