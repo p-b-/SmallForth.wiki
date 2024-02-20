@@ -20,6 +20,8 @@
 
 [[DEFINE|Word: define]]
 
+[[DEPTH|Word: depth]]
+
 [[DO|Word: do loop]] ( n m -- )
 
 [[DOCOL|Word: docol]]
@@ -42,6 +44,12 @@
 
 [[EXECUTE|Word: execute]]
 
+[[FALSE|Word: false]]
+
+[[HERE|Word: here]]
+
+[[(HERE)|Word: (here)]]
+
 [[I|Word: do loop]] ( -- iteration var )
 
 [[IF|Word: if/then/else]] ( b -- )
@@ -49,6 +57,10 @@
 [[ISOBJECT|Word: isObject]] ( el -- b )
 
 [[ISPTER|Word: isPter]] ( el|pter -- b )
+
+[[LITERAL|Word: literal]]
+
+[[#LITERAL|Word: #literal]]
 
 [[LOOP|Word: do loop]]
 
@@ -66,6 +78,8 @@
 
 [[RCLEAR|Word: clear, rclear]] ( r[...]  -- )
 
+[[RDEPTH|Word: rdepth]]
+
 [[ROT|Word: rot]] ( el1 el2 el3 -- el2 el3 el1 )
 
 [[-ROT|Word: reverse rot]] ( el1 el2 el3 -- el3 el1 el2 )
@@ -78,6 +92,8 @@
 
 [[SWAP|Word: swap]] ( el1 el2 -- el2 el1 )
 
+[[TDEPTH|Word: tdepth]]
+
 [[THEN|Word: if then else]]
 
 [[TOCHAR|Word: toChar]] ( n -- c )
@@ -85,6 +101,8 @@
 [[TOFLOAT|Word: toFloat]] ( n|$ -- f )
 
 [[TOINT|Word: toInt]] ( f|$|c -- n )
+
+[[TRUE|Word: true]]
 
 [[TUCK|Word: tuck]] ( el1 el2 -- el2 el1 el2 )
 
