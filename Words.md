@@ -44,7 +44,7 @@
 
 [[ISPTER|Word: isPter]] ( el|pter -- b )
 
-[[LOOP|Word: i]]
+[[LOOP|Word: do loop]]
 
 [[NIP|Word: nip]] ( el1 el2 - el2 )
 
@@ -82,13 +82,15 @@
 
 [[TYPE|Word: type]] ( el -- typeof(el) )
 
-UNLOOP 
+[[UNLOOP|Word: unloop)
 
 [[VARIABLE|Word: variable]]
 
 [[WHILE|Word: begin]]
 
 [[XOR|Word: xor]]
+
+[[+LOOP|Word: do loop]]
 
 [[-ROT|Word: -rot]] ( el1 el2 el3 -- el3 el1 el2 )
 
