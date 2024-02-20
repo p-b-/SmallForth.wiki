@@ -34,6 +34,8 @@
 
 [[EMIT|Word: emit]]
 
+[[EXCEPTION|Word: exception]]
+
 [[EXECUTE|Word: execute]]
 
 [[I|Word: do loop]] ( -- iteration var )
