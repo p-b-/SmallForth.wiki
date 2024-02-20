@@ -26,7 +26,7 @@
 
 [[DOCOL|Word: docol]]
 
-[[DOES>|Word: does>]]
+[[DOES>|Word: does]]
 
 [[DROP|Word: drop]] ( el1 -- )
 
