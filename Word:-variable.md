@@ -15,4 +15,4 @@ Pushes a pter to 10 onto the stack
 ## See also
 * [[CONSTANT|Word: Constant]]
 * [[!|Word: !]]
-* [[@|Words: @]]
+* [[@|Word: @]]
