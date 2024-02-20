@@ -6,4 +6,4 @@ Begin is an immediate word, and must be part of a colon definition.  It marks th
 * BEGIN xxx AGAIN
 * BEGIN xxx ( b -- ) WHILE yyy REPEAT
 
-Where xxx and yyy represent other words, and ( b -- ) represent a boolean flag on the stack to be consumed.
+Where xxx and yyy represent other words, and ( b -- ) represent a boolean flag on the stack to be consumed. In the BEGIN/WHILE/REPEAT loop, continuation to yyy happens if the flag is true.
