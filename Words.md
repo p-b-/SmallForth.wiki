@@ -72,6 +72,10 @@
 
 [[OVER|Word: over]] ( el1 el2 -- el1 el2 el1 )
 
+[[POSTPONE|Word: postpone]]
+
+[[(POSTPONE)|Word: (postpone)]]
+
 [[PSD|Word: psd]] ( -- )
 
 [[PTOP|Word: ptop]] ( el - el )
@@ -137,6 +141,11 @@
 [[-2ROT|Word: reverse 2rot]] ( el1 el2 el3 el4 el5 el6 -- el5 el6 el1 el2 el3 el4 )
 
 [[.|Word: .]] ( element -- )
+
+[[,|Word: ,]]
+
+[[\]|Word: \]]]
+
 
 [[.rs|Word: .rs]]  ( r[n...] -- r[n...] )
 
