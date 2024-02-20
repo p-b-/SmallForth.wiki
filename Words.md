@@ -84,7 +84,7 @@
 
 [[TYPE|Word: type]] ( el -- typeof(el) )
 
-[[UNLOOP|Word: unloop)
+[[UNLOOP|Word: unloop]]
 
 [[VARIABLE|Word: variable]]
 
