@@ -144,7 +144,8 @@
 
 [[,|Word: ,]]
 
-[[\]|Word: \]]]
+\] [[start compilation|Word: start compilation]]]
+[[\[|Word: end compilation]]
 
 
 [[.rs|Word: .rs]]  ( r[n...] -- r[n...] )
