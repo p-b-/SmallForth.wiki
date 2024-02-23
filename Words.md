@@ -169,7 +169,6 @@ Note, this isn't actually all the words yet. prebuiltwords.cpp contains the full
 
 \[ [[End copmilation|Word: end compilation]]
 
-
 [[.rs|Word: .rs]]  ( r[n...] -- r[n...] )
 
 [[.s|Word: .s]] ( [elements] -- [elements] )
@@ -184,7 +183,19 @@ Note, this isn't actually all the words yet. prebuiltwords.cpp contains the full
 
 [[\`|Word: \`]] ( -- address of word )
 
+[[#DEBUG|Word: #debug]]
+
+[[#DEBUGSTATE|Word: #debugState]] ( -- n )
+
+[[#REMBP|Word: #remBP]] ( n $word -- )
+
 [[#s|Word: #s]] ( el -- $ )
+
+[[#SDEBUG|Word: #sdebug]]
+
+[[#SETBP|Word: #setBP]] ( n $word -- )
+
+[[#TOGBP|Word: #togBP]] ( n $word -- )
 
 [[#refCount|Word: #refCount]] ( obj|pter - obj|pter )
 
