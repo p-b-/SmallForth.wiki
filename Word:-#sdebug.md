@@ -1,4 +1,4 @@
-
+Stop debugging by setting the debug state to 0.
 
 
 ## See also
