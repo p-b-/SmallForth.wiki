@@ -17,8 +17,6 @@ The debug-state is thread specific. This means that during debugging other threa
 
 * [[#DEBUG|Word: #debug]]
 
-* [[#DEBUGSTATE|Word: #debugState]] ( -- n )
-
 * [[#REMBP|Word: #remBP]] ( n $word -- )
 
 * [[#SDEBUG|Word: #sdebug]]
