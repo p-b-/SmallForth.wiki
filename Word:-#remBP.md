@@ -1,4 +1,6 @@
+( n $word -- )
 
+Remove a breakpoint from Instruction Pointer n, for word $word. If there is no breakpoint there, an exception is thrown.
 
 
 ## See also
