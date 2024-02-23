@@ -1,3 +1,6 @@
+( n $word -- )
+
+Set a breakpoint at Instruction Pointer n, for word $word. If one already exists an exception is thrown.
 
 
 ## See also
