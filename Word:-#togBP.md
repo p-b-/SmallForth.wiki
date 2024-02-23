@@ -1,6 +1,6 @@
 ( n $word -- )
 
-Toggle the breakpoint at Instruction Pointer n, for word $word. If there is no breakpoint at that IP, no error is thrown.
+Toggle the breakpoint at Instruction Pointer n, for word $word. If there is no breakpoint at that IP, an exception is thrown.
 
 
 ## See also
