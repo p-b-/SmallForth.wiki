@@ -6,6 +6,6 @@ It does not compile to assembly. However it does allow user-defined objects, has
 
 It isn't complete, and should be regarded as a toy implementation.
 
-Next in the pipeline to implement is to support concurrency. See article [Consideration on threading implementation](https://pbentley.pages.dev/article/threadingconsiderations) for how this might look.
+Next in the pipeline is supportting concurrency. See article [Consideration on threading implementation](https://pbentley.pages.dev/article/threadingconsiderations) for how this might look.
 
 [[All Words|Words]]
