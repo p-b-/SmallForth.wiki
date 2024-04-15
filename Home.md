@@ -1,6 +1,6 @@
 # Introduction
 
-SmallForth is based on Forth principles, though isn't an actual implementation of any of the Forth standards.
+SmallForth is based on Forth principles, though isn't an actual implementation of any of the Forth standards. The inspiration for this project was 'do what you love', and I love programming, and I've always wanted to write a Forth. A language that you write in itself is fascinating!
 
 It does not compile to assembly. However it does allow user-defined objects, has garbage collection, and is somewhat typesafe.
 
